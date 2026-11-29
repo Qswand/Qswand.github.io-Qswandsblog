@@ -1,0 +1,27 @@
+alternate: Qswand
+
+menu:
+  home: / || home
+  posts:
+    default: / || feather
+    archives: /archives/ || list-alt
+    categories: /categories/ || th
+    tags: /tags/ || tags
+  about: /about/ || user
+
+social:
+  github: https://github.com/Qswand || github || "#191717"
+
+sidebar:
+  position: left
+  avatar: avatar.jpg
+
+footer:
+  since: 2026
+  count: false
+
+post:
+  count: false
+
+reward:
+  enable: false
