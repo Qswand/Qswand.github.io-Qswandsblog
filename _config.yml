@@ -110,7 +110,7 @@ markdown:
     xhtmlOut: true
     breaks: true
     linkify: true
-    typographer: true
+    typographer: false
     quotes: '“”‘’'
   plugins:
     - plugin:
